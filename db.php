@@ -1,5 +1,5 @@
 <?php
-$conn = mysqli_connect("localhost", "root", "", "signup_details");
+$conn = mysqli_connect("localhost", "root", "", "testdb");
 if (!$conn) 
 {
     die("Connection failed ");
